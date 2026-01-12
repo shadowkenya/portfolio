@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kisii University – Live Map</title>
+<style>
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans‑serif;
+    }
+    #map-container {
+        position: relative;
+        width: 100%;
+        height: 100vh; /* full screen height */
+    }
+    iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+    .info-box {
+        position: absolute;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(255,255,255,0.95);
+        padding: 15px 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        text-align: center;
+        font-size: 1.2rem;
+        z-index: 10;
+    }
+    .info-box h3 {
+        margin: 0 0 6px 0;
+    }
+    @media (max-width: 768px) {
+        .info-box {
+            font-size: 1rem;
+            padding: 12px 15px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div id="map-container">
+    <!-- Google Maps responsive embed near Kisii University, Kisii, Kenya -->
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.4099645219253!2d34.77175021502035!3d-0.6742599999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182ef5dd4cb5388d%3A0x7f07c78c76d0ed37!2sKisii%20University!5e0!3m2!1sen!2ske!4v1705999999999!5m2!1sen!2ske"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no‑referrer‑when‑downgrade">
+    </iframe>
+
+    <div class="info-box">
+        <h3>Kisii University</h3>
+        <p>Kisii, Kisii County, Kenya</p>
+        <p>Off Kisii‑Kilgoris Road – Main Campus</p>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nalondo Market, Bungoma County Map</title>
+<style>
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+    #map-container {
+        position: relative;
+        width: 100%;
+        height: 100vh; /* Full page height */
+    }
+    iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+    .info-box {
+        position: absolute;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(255,255,255,0.95);
+        padding: 15px 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        font-size: 1.2rem;
+        text-align: center;
+        z-index: 10;
+    }
+    .info-box h3 {
+        margin: 0 0 6px 0;
+    }
+</style>
+</head>
+<body>
+
+<div id="map-container">
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20034.845972732917!2d34.57125!3d0.6567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182e0f2d6e711111%3A0x123456789abcdef!2sNalondo%20Market%2C%20Bungoma%20County%2C%20Kenya!5e0!3m2!1sen!2ske!4v1705980000000!5m2!1sen!2ske"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+    <div class="info-box">
+        <h3>Nalondo Market Area</h3>
+        <p>Near Nalondo Market – Bungoma County, Kenya</p>
+    </div>
+</div>
+
+</body>
+</html>

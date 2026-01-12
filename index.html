@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PM Portfolio</title>
+<link rel="icon" type="image" href="images/pm.jpg">
+    <!-- swiper css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- header design -->
+    <header class="header">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <a href="#" class="logo">Mayende <i class="fa fa-laptop" style="font-size:24px; color:#4CAF50;"></i> 
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+	     <a href="#education">Education</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="bx bx-moon" id="darkMode-icon"></div>
+
+        <div class="bx bx-menu" id="menu-icon"></div>
+    </header>
+    <!-- home section design -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, I'm</h3><br>
+            <h3>Peter Mayende</h3><br><br>
+            <p>I am a passionate full-stack web developer skilled in HTML, CSS, JavaScript, PHP, Python
+ and WordPress, focused on building responsive and user-friendly digital solutions.
+
+            </p>
+           
+            <div class="social-media">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+               
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+            </div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Date & Time Display</title>
+
+    <style>
+        /* Isolated container */
+        .date-time-box {
+            display: inline-block;
+            font-family: Arial, sans-serif;
+        }
+
+        .date-display {
+            font-size: 15px;
+            font-weight: 600;
+            color: #555;
+            padding: 6px 12px;
+            border-radius: 6px;
+            background: rgba(0, 0, 0, 0.05);
+            margin-bottom: 6px;
+        }
+
+        .time-display {
+            font-size: 14px;
+            font-weight: 500;
+            color: #333;
+            padding: 6px 12px;
+            border-radius: 6px;
+            background: rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Date & Time Section -->
+    <div class="date-time-box">
+        <div class="date-display" id="dateDisplay"></div>
+        <div class="time-display" id="timeDisplay"></div>
+    </div>
+
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+
+            /* Date */
+            const dateOptions = {
+                weekday: 'long',
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+            };
+
+            document.getElementById('dateDisplay').innerText =
+                now.toLocaleDateString('en-US', dateOptions);
+
+            /* Time */
+            let hours = now.getHours();
+            let minutes = now.getMinutes();
+            let seconds = now.getSeconds();
+            let ampm = hours >= 12 ? 'PM' : 'AM';
+
+            hours = hours % 12;
+            hours = hours ? hours : 12; // 0 becomes 12
+            minutes = minutes < 10 ? '0' + minutes : minutes;
+            seconds = seconds < 10 ? '0' + seconds : seconds;
+
+            document.getElementById('timeDisplay').innerText =
+                hours + ':' + minutes + ':' + seconds + ' ' + ampm;
+        }
+
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
+
+</body>
+</html>
+<br><br>
+        </div>
+
+        <div class="profession-container">
+            <div class="profession-box">
+                <div class="profession" style="--i:0;">
+                    <i class='bx bx-code-alt'></i>
+                    <h3>Frontend Dev</h3>
+                </div>
+                <div class="profession" style="--i:1;">
+                     <i class='bx bx-code-alt'></i>
+                    <h3>Backend Dev</h3>
+                </div>
+                <div class="profession" style="--i:2;">
+                     <i class='bx bx-code-alt'></i>
+                    <h3> Full Stack Dev</h3>
+                </div>
+                <div class="profession" style="--i:3;">
+                    <i class='bx bx-mobile-alt'></i>
+                    <h3>Mobile Dev</h3>
+                </div>
+
+                <div class="circle"></div>
+            </div>
+
+            <div class="overlay"></div>
+        </div>
+
+        <div class="home-img">
+            <img src="images/mann.png" alt="">
+        </div>
+    </section>
+
+    <!-- about section design -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/mann.png" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>
+               I’m Peter Mayende, passionate web developer solving problems with code.
+            </h3>
+            <p>
+               In all my work, I lead with integrity, faith and excellence, working closely with clients
+ to understand their unique needs and deliver reliable, high-quality digital solutions. I believe web
+ development is more than just coding, it is a partnership built on trust, creativity
+ and dedication to results that create real impact and lasting value.</p>
+<p style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <a href="https://wa.me/254758361830" target="_blank" class="btn" style="flex: 1 1 auto; min-width: 50px;">
+        Hire Me
+    </a>
+   <a href="cv.pdf" download class="btn" style="flex: 1 1 auto; min-width: 90px; background-color:#E53E3E; color:white;">
+        Download CV <i class="fa fa-arrow-down"></i>
+    </a>
+</p>
+        </div>
+    </section>
+<section class="education" id="education">
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="timeline">
+        <div class="timeline-entry left">
+            <div class="content-box">
+                <div class="arrow"></div>
+
+                <h3>KISII UNIVERSITY</h3>
+                <span class="timeline-date">2021 - 2025</span> 
+                <p class="qualification"><strong>Degree:</strong> Bachelor of Science in Computer Science</p>
+                <p class="description">Software Development, Data analysis and IT Management.</p>
+                <div class="button-group">
+                    <a href="kisii.html" target="_blank" class="view-link">View</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-entry right">
+            <div class="content-box">
+                <div class="arrow"></div>
+                <h3>ST JOSEPH'S NALONDO BOYS</h3>
+                <span class="timeline-date">2017 - 2020</span>
+                <p class="qualification"><strong>Certificate:</strong> Kenya Certificate of Secondary Education (K.C.S.E)</p>
+                <p class="description">Developed core strengths in critical thinking, problem-solving, and leadership.</p>
+                <div class="button-group">
+                    <a href="nalondo.html" target="_blank" class="view-link">View</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-entry left">
+            <div class="content-box">
+                <div class="arrow"></div>
+                <h3>MAROBO PRIMARY SCHOOL</h3>
+                <span class="timeline-date">2008 - 2016</span>
+                <p class="qualification"><strong>Certificate:</strong> Kenya certificate of Primary Education (K.C.P.E)</p>
+                <p class="description">Built foundations in literacy, numeracy and teamwork.</p>
+                <div class="button-group">
+                    <a href="marobo.html" target="_blank" class="view-link">View</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+/* =======================
+   EDUCATION TIMELINE STYLES
+======================= */
+.education {
+    padding: 80px 5%;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow-x: hidden;
+
+    /* Tech Motion Animated Background */
+    background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+    background-size: 600% 600%;
+    animation: techGradient 15s ease infinite;
+}
+
+/* Animated gradient keyframes */
+@keyframes techGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* CSS-only tech lines overlay (works without images) */
+.education::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.05), rgba(255,255,255,0.05) 1px, transparent 1px, transparent 20px),
+      repeating-linear-gradient(-45deg, rgba(255,255,255,0.05), rgba(255,255,255,0.05) 1px, transparent 1px, transparent 20px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Heading */
+.education .heading {
+    font-size: clamp(2.5rem, 8vw, 4rem);
+    text-align: center;
+    margin-bottom: 60px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.education .heading span {
+    color: #ef4444;
+}
+
+/* Timeline Container */
+.timeline {
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto;
+    z-index: 1; /* above background */
+}
+
+/* Vertical line */
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background-color: #ef4444;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+}
+
+/* Entry Boxes */
+.timeline-entry {
+    padding: 15px 40px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+.timeline-entry.left { left: 0; text-align: right; }
+.timeline-entry.right { left: 50%; text-align: left; }
+
+/* Timeline Marker Dots */
+.timeline-entry::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    right: -10px;
+    background-color: #1f2937;
+    border: 4px solid #ef4444;
+    top: 35px;
+    border-radius: 50%;
+    z-index: 2;
+}
+.timeline-entry.right::after { left: -10px; }
+
+/* Card Design */
+.content-box {
+    padding: clamp(20px, 5vw, 40px);
+    background-color: #ffffff;
+    position: relative;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.timeline-entry h3 {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    color: #111827;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.timeline-date {
+    font-size: clamp(1.1rem, 4vw, 1.6rem);
+    color: #ef4444;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.qualification {
+    font-size: clamp(1rem, 3.5vw, 1.4rem);
+    color: #374151;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.description {
+    font-size: clamp(0.9rem, 3vw, 1.2rem);
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* Responsive Arrow */
+.arrow {
+    height: 0;
+    width: 0;
+    position: absolute;
+    top: 30px;
+    border: medium solid white;
+    display: block;
+}
+
+.timeline-entry.left .arrow {
+    right: -15px;
+    border-width: 10px 0 10px 15px;
+    border-color: transparent transparent transparent white;
+}
+
+.timeline-entry.right .arrow {
+    left: -15px;
+    border-width: 10px 15px 10px 0;
+    border-color: transparent white transparent transparent;
+}
+
+/* Button */
+.view-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #ef4444;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Responsive Mobile Optimization */
+@media (max-width: 768px) {
+    .timeline::after {
+        left: 20px;
+    }
+    .timeline-entry {
+        width: 100%;
+        padding-left: 50px;
+        padding-right: 10px;
+        text-align: left !important;
+        left: 0 !important;
+    }
+    .timeline-entry::after {
+        left: 10px !important;
+    }
+    .timeline-entry.left .arrow, 
+    .timeline-entry.right .arrow {
+        left: -15px;
+        right: auto;
+        border-width: 10px 15px 10px 0;
+        border-color: transparent white transparent transparent;
+    }
+    .content-box {
+        padding: 20px;
+    }
+}
+</style>
+
+
+<section class="services" id="services">
+    <h2 class="heading">My <span>Services</span></h2>
+
+    <div class="services-container">
+        <div class="services-box">
+            <i class='bx bx-code-alt'></i>
+            <h3>Frontend Dev</h3>
+            <p>
+                • Responsive & Interactive UI<br>
+                • React.js, Tailwind & Bootstrap<br>
+                • Modern, User-Friendly Design
+            </p>
+            <a href="https://wa.me/254758361830" target="_blank" class="btn">Hire Me</a>
+        </div>
+
+        <div class="services-box"> 
+            <i class='bx bx-code-alt'></i>
+            <h3>Backend Dev</h3>
+            <p>
+                • Secure Server-Side Apps<br>
+                • PHP, Node.js & Python API<br>
+                • MySQL, MongoDB & PostgreSQL
+            </p>
+            <a href="https://wa.me/254758361830" target="_blank" class="btn">Hire Me</a>
+        </div>
+
+        <div class="services-box">
+            <i class='bx bx-code-alt'></i>
+            <h3>Full Stack Dev</h3>
+            <p>
+                • End-to-End Web Solutions<br>
+                • Database & API Integration<br>
+                • Complete Scalable Systems
+            </p>
+            <a href="https://wa.me/254758361830" target="_blank" class="btn">Hire Me</a>
+        </div>
+
+        <div class="services-box">
+            <i class='bx bx-server'></i>
+            <h3>Web Hosting</h3>
+            <p>
+                • Domain & SSL Configuration<br>
+                • Cloud Deployment & Support<br>
+                • 99.9% Uptime Management
+            </p>
+            <a href="https://wa.me/254758361830" target="_blank" class="btn">Hire Me</a>
+        </div>
+
+        <div class="services-box">
+            <i class='bx bx-mobile-alt'></i>
+            <h3>Mobile Apps Dev</h3>
+            <p>
+                • Cross-Platform Solutions<br>
+                • Mobile-First UI/UX Design<br>
+                • Fast & Secure App Performance
+            </p>
+            <a href="https://wa.me/254758361830" target="_blank" class="btn">Hire Me</a>
+        </div>
+
+        <div class="services-box">
+            <i class='bx bx-bar-chart-alt'></i>
+            <h3>Digital Marketing</h3>
+            <p>
+                • Content & Brand Strategy<br>
+                • Growth & Traffic Analytics<br>
+                • Audience Engagement Plans
+            </p>
+            <a href="https://wa.me/254758361830" target="_blank" class="btn">Hire Me</a>
+        </div>
+    </div>
+</section>
+    <!-- portfolio section design -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="images/desktop.png" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>E-Commerce Store</h4>
+                    <p>A full-featured online shop with product listings, cart, checkout and payment gateway</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="images/b6.jpg" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>Blogging Platform</h4>
+                    <p>A platform where users can create, edit and publish blog posts with categories and comments.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/02.JPG" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>Online Learning Platform</h4>
+                    <p>A site for delivering courses, quizzes and certificates.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+     
+
+        </div>
+    </section>
+<style>
+    /* Section Container with White Network Background */
+    .professional-skills {
+        padding: 5rem 9%;
+        background: #ffffff; /* Pure White Background */
+        position: relative;
+        overflow: hidden;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    /* Animated Network "Nodes" - Light Version */
+    .professional-skills::before {
+        content: "";
+        position: absolute;
+        width: 200%;
+        height: 200%;
+        top: -50%;
+        left: -50%;
+        background-image: 
+            radial-gradient(circle, rgba(0, 238, 255, 0.2) 1.5px, transparent 1.5px),
+            radial-gradient(circle, rgba(0, 238, 255, 0.1) 1.5px, transparent 1.5px);
+        background-size: 80px 80px;
+        background-position: 0 0, 40px 40px;
+        animation: networkMove 25s linear infinite;
+        z-index: 1;
+    }
+
+    /* Subtle Data Grid Lines */
+    .professional-skills::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: 
+            linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+        background-size: 40px 40px;
+        z-index: 0;
+    }
+
+    @keyframes networkMove {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    .skills-content {
+        position: relative;
+        z-index: 2;
+        max-width: 750px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .progress-box {
+        margin-bottom: 2rem;
+        background: rgba(255, 255, 255, 0.8); /* Slight translucency */
+        padding: 25px;
+        border-radius: 15px;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Soft shadow for depth */
+        backdrop-filter: blur(5px);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .progress-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(0, 238, 255, 0.15);
+        border-color: #0ef;
+    }
+
+    .progress-box h3 {
+        display: flex;
+        justify-content: space-between;
+        color: #333; /* Dark text for readability */
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .progress-box .bar {
+        height: 10px;
+        width: 100%;
+        background: #f0f2f5; /* Light gray track */
+        border-radius: 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .progress-box .bar span {
+        display: block;
+        height: 100%;
+        background: linear-gradient(90deg, #00c6ff, #0072ff); /* Modern Blue Gradient */
+        border-radius: 20px;
+        width: 0;
+        animation: fillProgress 2.5s cubic-bezier(0.17, 0.67, 0.83, 0.67) forwards;
+    }
+
+    @keyframes fillProgress {
+        to { width: var(--target); }
+    }
+
+    /* Target Percentages */
+    .sk-1 { --target: 95%; }
+    .sk-2 { --target: 90%; }
+    .sk-3 { --target: 88%; }
+    .sk-4 { --target: 85%; }
+    .sk-5 { --target: 82%; }
+
+    /* Heading Styling for Light Mode */
+    .heading {
+        text-align: center;
+        font-size: 3rem;
+        color: #333;
+        margin-bottom: 3rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    .heading span {
+        color: #0072ff; /* Blue accent */
+    }
+</style>
+
+<section class="professional-skills" id="professional-skills">
+    <h2 class="heading">Professional <span>Skills</span></h2>
+
+    <div class="skills-content">
+        <div class="progress-box">
+            <h3>Problem Solving <span>95%</span></h3>
+            <div class="bar"><span class="sk-1"></span></div>
+        </div>
+
+        <div class="progress-box">
+            <h3>Communication <span>90%</span></h3>
+            <div class="bar"><span class="sk-2"></span></div>
+        </div>
+
+        <div class="progress-box">
+            <h3>Adaptability <span>88%</span></h3>
+            <div class="bar"><span class="sk-3"></span></div>
+        </div>
+
+        <div class="progress-box">
+            <h3>Team Leadership <span>85%</span></h3>
+            <div class="bar"><span class="sk-4"></span></div>
+        </div>
+
+        <div class="progress-box">
+            <h3>Strategic Thinking <span>82%</span></h3>
+            <div class="bar"><span class="sk-5"></span></div>
+        </div>
+    </div>
+</section>
+<style>
+    /* Section Container with White Network Background */
+    .technical-skills {
+        padding: 5rem 9%;
+        background: #ffffff; /* Consistent White Background */
+        position: relative;
+        overflow: hidden;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    /* Animated Network "Nodes" - Consistent with previous section */
+    .technical-skills::before {
+        content: "";
+        position: absolute;
+        width: 200%;
+        height: 200%;
+        top: -50%;
+        left: -50%;
+        background-image: 
+            radial-gradient(circle, rgba(0, 198, 255, 0.2) 1.5px, transparent 1.5px),
+            radial-gradient(circle, rgba(0, 114, 255, 0.1) 1.5px, transparent 1.5px);
+        background-size: 80px 80px;
+        background-position: 0 0, 40px 40px;
+        animation: techNetworkMove 30s linear infinite;
+        z-index: 1;
+    }
+
+    /* Subtle Data Grid Lines */
+    .technical-skills::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: 
+            linear-gradient(rgba(0, 0, 0, 0.02) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(0, 0, 0, 0.02) 1px, transparent 1px);
+        background-size: 50px 50px;
+        z-index: 0;
+    }
+
+    @keyframes techNetworkMove {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+    }
+
+    .tech-skills-content {
+        position: relative;
+        z-index: 2;
+        max-width: 750px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .tech-progress-box {
+        margin-bottom: 2rem;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 25px;
+        border-radius: 15px;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease;
+    }
+
+    .tech-progress-box:hover {
+        transform: scale(1.02);
+        box-shadow: 0 12px 35px rgba(0, 114, 255, 0.1);
+        border-color: #0072ff;
+    }
+
+    .tech-progress-box h3 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: #222;
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    /* Target Percentages */
+    .t-sk1 { --percent: 95%; }
+    .t-sk2 { --percent: 90%; }
+    .t-sk3 { --percent: 85%; }
+    .t-sk4 { --percent: 75%; }
+    .t-sk5 { --percent: 80%; }
+
+    .tech-progress-box .bar {
+        height: 12px;
+        width: 100%;
+        background: #f0f2f5;
+        border-radius: 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .tech-progress-box .bar span {
+        display: block;
+        height: 100%;
+        background: linear-gradient(90deg, #00c6ff, #0072ff);
+        border-radius: 20px;
+        width: 0;
+        animation: fillTech 2s cubic-bezier(0.1, 1, 0.1, 1) forwards;
+    }
+
+    @keyframes fillTech {
+        to { width: var(--percent); }
+    }
+
+    .heading {
+        text-align: center;
+        font-size: 3rem;
+        color: #333;
+        margin-bottom: 3rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    .heading span {
+        color: #0072ff;
+    }
+</style>
+
+<section class="technical-skills" id="technical-skills">
+    <h2 class="heading">Technical <span>Expertise</span></h2>
+
+    <div class="tech-skills-content">
+        <div class="tech-progress-box">
+            <h3>Frontend (HTML/CSS) <span>95%</span></h3>
+            <div class="bar"><span class="t-sk1"></span></div>
+        </div>
+
+        <div class="tech-progress-box">
+            <h3>JavaScript (ES6+) <span>90%</span></h3>
+            <div class="bar"><span class="t-sk2"></span></div>
+        </div>
+
+        <div class="tech-progress-box">
+            <h3>React & Next.js <span>85%</span></h3>
+            <div class="bar"><span class="t-sk3"></span></div>
+        </div>
+
+        <div class="tech-progress-box">
+            <h3>PHP & Backend <span>75%</span></h3>
+            <div class="bar"><span class="t-sk4"></span></div>
+        </div>
+
+        <div class="tech-progress-box">
+            <h3>Python & AI <span>80%</span></h3>
+            <div class="bar"><span class="t-sk5"></span></div>
+        </div>
+    </div>
+</section>
+<style>
+    /* Section Container with White Tech Motion Background */
+    .coding-languages {
+        padding: 5rem 9%;
+        background: #ffffff;
+        position: relative;
+        overflow: hidden;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Animated Tech Motion: Floating "Binary" Stream */
+    .coding-languages::before {
+        content: "10101100 01101 11010 00101 11100 10101";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        font-size: 14px;
+        color: rgba(0, 114, 255, 0.04); /* Very subtle light blue */
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        line-height: 20px;
+        letter-spacing: 10px;
+        animation: dataScroll 40s linear infinite;
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    @keyframes dataScroll {
+        from { transform: translateY(0); }
+        to { transform: translateY(-50%); }
+    }
+
+    /* Subtle Grid Layer */
+    .coding-languages::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: 
+            linear-gradient(rgba(0, 198, 255, 0.05) 1.5px, transparent 1.5px),
+            linear-gradient(90deg, rgba(0, 198, 255, 0.05) 1.5px, transparent 1.5px);
+        background-size: 60px 60px;
+        z-index: 0;
+    }
+
+    .languages-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .lang-box {
+        margin-bottom: 2rem;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 20px 25px;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 114, 255, 0.1);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+        transition: 0.4s ease;
+    }
+
+    .lang-box:hover {
+        transform: scale(1.02) translateX(10px);
+        border-color: #0072ff;
+        box-shadow: 0 15px 35px rgba(0, 114, 255, 0.1);
+    }
+
+    .lang-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+    .lang-info h3 {
+        color: #333;
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+
+    .lang-info span {
+        color: #0072ff;
+        font-weight: 600;
+    }
+
+    .lang-bar {
+        height: 12px;
+        width: 100%;
+        background: #f0f2f5;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .lang-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #00c6ff, #0072ff);
+        border-radius: 20px;
+        width: 0;
+        animation: fillBar 2.5s cubic-bezier(0.1, 1, 0.1, 1) forwards;
+    }
+
+    @keyframes fillBar {
+        to { width: var(--lvl); }
+    }
+
+    /* Heading Styling */
+    .heading {
+        text-align: center;
+        font-size: 3rem;
+        color: #333;
+        margin-bottom: 4rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    .heading span {
+        color: #0072ff;
+    }
+
+    /* Skill Levels */
+    .l-js { --lvl: 92%; }
+    .l-py { --lvl: 88%; }
+    .l-php { --lvl: 80%; }
+    .l-sql { --lvl: 85%; }
+    .l-cpp { --lvl: 75%; }
+    .l-java { --lvl: 78%; }
+
+</style>
+
+<section class="coding-languages" id="coding-languages">
+    <h2 class="heading">Coding <span>Languages</span></h2>
+
+    <div class="languages-content">
+        <div class="lang-box">
+            <div class="lang-info">
+                <h3>JavaScript (ES6+)</h3>
+                <span>92%</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill l-js"></div></div>
+        </div>
+
+        <div class="lang-box">
+            <div class="lang-info">
+                <h3>Python</h3>
+                <span>88%</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill l-py"></div></div>
+        </div>
+
+        <div class="lang-box">
+            <div class="lang-info">
+                <h3>PHP</h3>
+                <span>80%</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill l-php"></div></div>
+        </div>
+
+        <div class="lang-box">
+            <div class="lang-info">
+                <h3>SQL (MySQL/PostgreSQL)</h3>
+                <span>85%</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill l-sql"></div></div>
+        </div>
+
+        <div class="lang-box">
+            <div class="lang-info">
+                <h3>C++</h3>
+                <span>75%</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill l-cpp"></div></div>
+        </div>
+
+        <div class="lang-box">
+            <div class="lang-info">
+                <h3>Java</h3>
+                <span>78%</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill l-java"></div></div>
+        </div>
+    </div>
+</section>
+<style>
+    /* Section Container with White Tech Motion Background */
+    .coding-languages {
+        padding: 5rem 9%;
+        background: #ffffff;
+        position: relative;
+        overflow: hidden;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Animated Tech Motion: Floating "Binary" Stream */
+    .coding-languages::before {
+        content: "10101100 01101 11010 00101 11100 10101";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        font-size: 14px;
+        color: rgba(0, 114, 255, 0.04); /* Very subtle light blue */
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        line-height: 20px;
+        letter-spacing: 10px;
+        animation: dataScroll 40s linear infinite;
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    @keyframes dataScroll {
+        from { transform: translateY(0); }
+        to { transform: translateY(-50%); }
+    }
+
+    /* Subtle Grid Layer */
+    .coding-languages::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: 
+            linear-gradient(rgba(0, 198, 255, 0.05) 1.5px, transparent 1.5px),
+            linear-gradient(90deg, rgba(0, 198, 255, 0.05) 1.5px, transparent 1.5px);
+        background-size: 60px 60px;
+        z-index: 0;
+    }
+
+    .languages-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .lang-box {
+        margin-bottom: 2rem;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 20px 25px;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 114, 255, 0.1);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+        transition: 0.4s ease;
+    }
+
+    .lang-box:hover {
+        transform: scale(1.02) translateX(10px);
+        border-color: #0072ff;
+        box-shadow: 0 15px 35px rgba(0, 114, 255, 0.1);
+    }
+
+    .lang-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+    .lang-info h3 {
+        color: #333;
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+
+    .lang-info span {
+        color: #0072ff;
+        font-weight: 600;
+    }
+
+    .lang-bar {
+        height: 12px;
+        width: 100%;
+        background: #f0f2f5;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .lang-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #00c6ff, #0072ff);
+        border-radius: 20px;
+        width: 0;
+        animation: fillBar 2.5s cubic-bezier(0.1, 1, 0.1, 1) forwards;
+    }
+
+    @keyframes fillBar {
+        to { width: var(--lvl); }
+    }
+
+    /* Heading Styling */
+    .heading {
+        text-align: center;
+        font-size: 3rem;
+        color: #333;
+        margin-bottom: 4rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    .heading span {
+        color: #0072ff;
+    }
+
+    /* Skill Levels */
+    .l-js { --lvl: 92%; }
+    .l-py { --lvl: 88%; }
+    .l-php { --lvl: 80%; }
+    .l-sql { --lvl: 85%; }
+    .l-cpp { --lvl: 75%; }
+    .l-java { --lvl: 78%; }
+
+</style>
+
+<style>
+    /* Welcome Section Container */
+    .welcome-client {
+        padding: 8rem 9%;
+        background: #ffffff;
+        position: relative;
+        overflow: hidden;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Animated Technology Motion Background */
+    .welcome-client::before {
+        content: "";
+        position: absolute;
+        width: 150%;
+        height: 150%;
+        background: radial-gradient(circle, rgba(0, 114, 255, 0.05) 1px, transparent 1px);
+        background-size: 30px 30px;
+        animation: rotateGrid 60s linear infinite;
+        z-index: 1;
+    }
+
+    @keyframes rotateGrid {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    .welcome-content {
+        max-width: 600px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .welcome-content h1 {
+        font-size: 4.5rem;
+        font-weight: 800;
+        line-height: 1.2;
+        color: #333;
+        margin-bottom: 1.5rem;
+    }
+
+    .welcome-content h1 span {
+        color: #0072ff;
+        display: block;
+    }
+
+    .welcome-content p {
+        font-size: 1.6rem;
+        color: #666;
+        margin-bottom: 3rem;
+        line-height: 1.8;
+    }
+
+    /* Modern Tech Button */
+    .btn-welcome {
+        display: inline-block;
+        padding: 1.5rem 4rem;
+        background: linear-gradient(90deg, #00c6ff, #0072ff);
+        color: #fff;
+        font-weight: 600;
+        font-size: 1.4rem;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0 10px 20px rgba(0, 114, 255, 0.3);
+        transition: 0.3s ease;
+    }
+
+    .btn-welcome:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 30px rgba(0, 114, 255, 0.4);
+    }
+
+    /* Visual Tech Element */
+    .welcome-img {
+        position: relative;
+        z-index: 2;
+        width: 400px;
+        height: 400px;
+        background: rgba(0, 114, 255, 0.03);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid rgba(0, 114, 255, 0.1);
+        animation: float 4s ease-in-out infinite;
+    }
+
+    .welcome-img i {
+        font-size: 15rem;
+        color: #0072ff;
+        filter: drop-shadow(0 0 15px rgba(0, 114, 255, 0.2));
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+
+    /* Responsive */
+    @media (max-width: 991px) {
+        .welcome-client {
+            flex-direction: column;
+            text-align: center;
+            padding-top: 12rem;
+        }
+        .welcome-content {
+            margin-bottom: 5rem;
+        }
+        .welcome-content h1 {
+            font-size: 3.5rem;
+        }
+    }
+</style>
+
+<section class="welcome-client" id="home">
+    <div class="welcome-content">
+        <h1>Welcome to My <span>Digital Space</span></h1>
+        <p>I build modern, scalable web solutions with a focus on clean code and exceptional user experience. Let's turn your vision into a high-performance reality.</p>
+        <a href="#contact" class="btn-welcome">Hire Me Now</a>
+    </div>
+
+    <div class="welcome-img">
+        <i class='bx bx-rocket'></i>
+    </div>
+</section>
+<section class="testimonial-container" id="testimonial">
+    <h2 class="heading"><span>Testimonials</span></h2>
+
+    <div class="testimonial-wrapper">
+        <div class="testimonial-box mySwiper">
+            <div class="testimonial-content swiper-wrapper">
+                
+                <div class="testimonial-slide swiper-slide">
+                    <div class="user-icon-wrap">
+                        <i class='bx bxs-user-circle'></i>
+                    </div>
+                    <h3>Jackson Otuma</h3>
+                    <p>"Delivered beyond expectations. The attention to detail and reliability is truly impressive."</p>
+                </div>
+
+                <div class="testimonial-slide swiper-slide">
+                    <div class="user-icon-wrap">
+                        <i class='bx bxs-user-circle'></i>
+                    </div>
+                    <h3>Flora Chepkemoi</h3>
+                    <p>"Extremely creative and fast. My website looks modern and performs perfectly on all devices."</p>
+                </div>
+
+                <div class="testimonial-slide swiper-slide">
+                    <div class="user-icon-wrap">
+                        <i class='bx bxs-user-circle'></i>
+                    </div>
+                    <h3>David Grayson</h3>
+                    <p>"A highly professional developer who knows exactly how to turn a vision into a digital reality."</p>
+                </div>
+
+                <div class="testimonial-slide swiper-slide">
+                    <div class="user-icon-wrap">
+                        <i class='bx bxs-user-circle'></i>
+                    </div>
+                    <h3>Sarah Mwangi</h3>
+                    <p>"Exceptional coding skills. The project was completed on time and with clean, scalable code."</p>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Main Layout Container */
+    .contact-work-section {
+        padding: 5rem 9%;
+        background: #ffffff;
+        font-family: 'Poppins', sans-serif;
+        position: relative;
+    }
+
+    /* Flexbox Container for side-by-side alignment */
+    .flex-container {
+        display: flex;
+        align-items: stretch; /* Ensures both cards are the same height */
+        gap: 3rem;
+    }
+
+    /* Left Side: Contact Form */
+    .contact-side {
+        flex: 1.2;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    /* Enlarge effect when active/focused */
+    .contact-side:focus-within {
+        transform: scale(1.02);
+    }
+
+    .side-heading {
+        font-size: 2.8rem;
+        margin-bottom: 2rem;
+        color: #333;
+        font-weight: 700;
+        /* Ensures both headers start at exactly the same vertical point */
+        line-height: 1.2; 
+    }
+
+    .side-heading span { color: #0072ff; }
+
+    .input-box {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .input-box input, 
+    .contact-side textarea {
+        width: 100%;
+        padding: 1.2rem;
+        font-size: 1rem;
+        color: #333;
+        background: #f8f9fa;
+        border-radius: 0.8rem;
+        margin-bottom: 1.2rem;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .input-box input:focus, .contact-side textarea:focus {
+        border-color: #0072ff;
+        background: #fff;
+    }
+
+    .input-box input { width: 48.5%; }
+
+    .btn-send {
+        padding: 1.2rem 3rem;
+        background: #0072ff;
+        border-radius: 5rem;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+        border: none;
+        box-shadow: 0 5px 15px rgba(0, 114, 255, 0.3);
+        transition: 0.3s;
+    }
+
+    .btn-send:hover { background: #0056b3; }
+
+    /* Right Side: Work Status Card */
+    .work-side {
+        flex: 1;
+        background: #fff;
+        padding: 2.5rem;
+        border-radius: 2rem;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        border: 1px solid rgba(0, 114, 255, 0.1);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .status-item { margin-bottom: 1.5rem; }
+
+    .status-label {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #555;
+    }
+
+    .progress-bg {
+        height: 8px;
+        background: #eee;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .progress-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #00c6ff, #0072ff);
+        border-radius: 10px;
+        width: 0;
+        animation: fillBar 2s ease-out forwards;
+    }
+
+    @keyframes fillBar { to { width: var(--val); } }
+
+    .work-image {
+        width: 100%;
+        height: 150px;
+        margin-top: auto; /* Pushes image to bottom */
+        border-radius: 1.2rem;
+        object-fit: cover;
+    }
+
+    /* SUCCESS POP-UP STYLE */
+    .popup {
+        position: fixed;
+        top: -100px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #28a745;
+        color: white;
+        padding: 15px 40px;
+        border-radius: 50px;
+        font-weight: 600;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        z-index: 1000;
+        transition: 0.5s ease;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .popup.show {
+        top: 30px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 991px) {
+        .flex-container { flex-direction: column; }
+        .input-box input { width: 100%; }
+        .side-heading { font-size: 2.2rem; }
+    }
+</style>
+
+<div id="successPopup" class="popup">
+    <i class='bx bxs-check-circle'></i> Sent Successfully!
+</div>
+
+<section class="contact-work-section" id="contact">
+    <div class="flex-container">
+        
+        <div class="contact-side" id="contactFormCard">
+            <h2 class="side-heading">Contact <span>Me</span></h2>
+            <form id="contactForm">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Mobile Number">
+                    <input type="text" placeholder="Subject">
+                </div>
+                <textarea rows="7" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn-send">Send Message</button>
+            </form>
+        </div>
+
+        <div class="work-side">
+            <h2 class="side-heading">Ready to <span>Work</span></h2>
+            
+            <div class="status-item">
+                <div class="status-label">Remote Work <span>100%</span></div>
+                <div class="progress-bg"><div class="progress-fill" style="--val: 100%;"></div></div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-label">Full-Time <span>100%</span></div>
+                <div class="progress-bg"><div class="progress-fill" style="--val: 100%;"></div></div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-label">Internship <span>90%</span></div>
+                <div class="progress-bg"><div class="progress-fill" style="--val: 90%;"></div></div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-label">Contract <span>95%</span></div>
+                <div class="progress-bg"><div class="progress-fill" style="--val: 95%;"></div></div>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600" alt="Work Setup" class="work-image">
+        </div>
+
+    </div>
+</section>
+
+<script>
+    const contactForm = document.getElementById('contactForm');
+    const popup = document.getElementById('successPopup');
+
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault(); // Prevent actual page reload
+        
+        // Show Popup
+        popup.classList.add('show');
+        
+        // Hide Popup after 3 seconds
+        setTimeout(() => {
+            popup.classList.remove('show');
+        }, 3000);
+
+        // Clear Form
+        contactForm.reset();
+    });
+</script>
+
+    <!-- footer design -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p> &copy; 2026 . All Rights Reserved. Managed By Peter Mayende</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+
+    <!-- scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <!-- custom js -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
